@@ -8,7 +8,7 @@ Any module owner is registered as a *person*. A person is not automatically a *u
 - **City Name**
 - **Country of Residence** selected from a list of supported countries.
 
-Note that a *person* can be registered with minimum his *name*, *city* and *country of residence* by administrators in order to maintain module data for that person. So in some way this registration must be part of an agreement when a person want to participate in a module meeting where the persons modules are used. A *person* that becomes a user can accept the terms of use himself.
+Note that a *person* can be registered with minimum his *name*, *city* and *country of residence* by administrators in order to maintain module data for that person. So in some way this registration must be part of an agreement when a person want to participate in a module meeting where the persons modules are used. However, a *person* that becomes a *user* can accept the terms of use himself.
 
 ### User
 A *person* can be invited to be a user. Only administrators can send invitations, which are emails send to the persons email addresses.
