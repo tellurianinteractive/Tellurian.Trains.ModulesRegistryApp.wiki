@@ -12,6 +12,7 @@ Any module owner is registered as a *person*. A person is not automatically a *u
 ### User
 A *person* can be invited to be a user. Only administrators can send invitations, which are emails send to the persons email addresses.
 When the invited person respond to the invitation, he can sign up by creating a password. 
+- **Email Address** is the username. 
 - **Object Id** is a required value to provide when signing up. It will also be reset when changing password.
 - **Last Login Time** of the user.
 - **Last Accepted Terms of Use** is the time the user accepted the apps terms of use.
