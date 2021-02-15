@@ -1,0 +1,1 @@
+© Stefan Fjällemark 2018-2021
