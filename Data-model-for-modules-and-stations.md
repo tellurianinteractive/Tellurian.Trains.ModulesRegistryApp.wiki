@@ -24,6 +24,14 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 - **Part of Station** is an optional reference to the *station* where the module is the station or a part of it.
 - **Note** Anything else of importance for using the module in a layout.
 
+#### Module Ownership
+In order to handle who may create, update and delete modules, the owners of the modules must be specified. A module can be owned by one or several individuals, or an association, or a combination of these. Module ownership is therefore defined like this:
+- **Module** the module that is owned.
+- **Personal Owner** or **Group Owner** which reference a *person* or a *group* respectively. A *group* as *persons* as members.
+- **Owner Share** expressed as the divisor. Example 2 means owning 1/2 and 3 means owning 1/3. In this way, any partial ownership can be specified without decimals.
+
+It should be possible to transfer ownership to another *person* or *group*. In the case a personal owner don't want to administrer his modules, any person with *data management* permissions in the same group as the owner may also administer the module.
+
 ### Stations
 In addition to the data about *modules* above, stations need more data:
 - **Full Name** of station. It defaults to the module full name if the stations is only one module.
