@@ -1,0 +1,13 @@
+# Welcome to the **Modules Registry App** wiki!
+
+The app is for maintaining data, drawings and documentation of *model railway modules*.
+Drawings for the modules are required to plan meeting layouts.
+Data about the modules is used for planning schedules and cargo flow.
+Modules are build in different scales, themes and track standards.
+
+The app is intended to handle all these aspects of *model railway modules* for any user within Europe.
+It will be translated to new languages as required and assisted by the community.
+
+Read more:
+- [Data model for modules and stations]()
+
