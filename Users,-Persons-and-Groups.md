@@ -29,5 +29,5 @@ A group is any set of people that has a reason to administer modules collectivel
 - **Country of Residence** selected from a list of supported countries. Note that a group can only have members from the same country.
 
 #### Group Member
-- **Is Global Administrator** YES/NO default NO. Gives the user access to all functionality across all countries.
-- **Is Country Administrator** YES/NO default NO. Gives the user access to all functionality for his country of residence.
+- **Is Group Administrator** YES/NO default NO. Gives the user right to add an remove members.
+- **Is Data Administrator** YES/NO default NO. Gives the user right to administer all members moddules.
