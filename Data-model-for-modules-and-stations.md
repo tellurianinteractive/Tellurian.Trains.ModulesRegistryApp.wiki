@@ -42,6 +42,7 @@ In addition to the data about *modules* above, stations need more data:
 - **Is Junction** YES/NO where NO is default. This is simpler modules that is *not* a station but where the track divides.
 - **Is End** YES/NO where NO is default. Set YES if the station is an end station (no through tracks).
 - **Is in Region** is an optional association with a *region*. In this case, the *region* is used for forwarding cargo when the station is *not* in the layout. When a station is in a *layout* shadow stations are often associated with one or several regions to forwards cargo to stations not present on the layout.
+- **PDF Instructions** of how to operate the station. 
 
 Stations are the only modules where you will be able to record train arrival/departure times.
 
