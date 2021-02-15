@@ -66,6 +66,7 @@ A station may have zero or any number of cargo customers. Properties for each cu
 - **Opened Year** is the year from when the customer existed at the station. Optional.
 - **Closed Year** is the year from when the customer no longer existed at the station. Optional.
 - **Track or Area** is the default track or loading area where the customer ships and receive cargo. The track or area does not need to be defined as a *station track*, and it can be overridden for specific arriving or departing cargo.
+- **Track or Area Color** is an optional way to add colouring to the waybills to easier find where to load or unload.
 
 #### Station Customer Cargo
 For each station customer any number of inbound or outbound quantities of specific cargo can be defined:
@@ -76,6 +77,7 @@ For each station customer any number of inbound or outbound quantities of specif
 - **Quantity** expressed as *wagons*, but prepared to be extended to *cubic metres*, *tonnes* or *pieces*. However, this requires detailed data about wagon capacity.
 - **Ready time** defines when either when cargo is ready to be shipped or when it is unloaded. This intended to be resolved when printing loading or unloading instructions on waybills.
 - **Track or Area** only if overriding default for customer.
+- **Track or Area Color** if overriding default for customer.
 - **From Year** is the year from when this cargo apply. Optional.
 - **Upto Year** is the year from when this cargo no longer apply. Optional.
 
