@@ -23,7 +23,9 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 - **Is Available** YES/NO where YES is default. Set NO if the module is not yet ready or temporary not available for some reason. If the module is a station or part of, the station will also appear as not availavbe.
 - **Part of Station** is an optional reference to the *station* where the module is the station or a part of it.
 - **Note** Anything else of importance for using the module in a layout.
-
+- **DWG Drawing** of the module. There can be only one drawing of this type.
+- **SKP Drawing** of the module. There can be only one drawing of this type.
+- **PDF Document** with additional description of module. It is *NOT* a replacement for entering data. There can be only one document of this type.
 #### Module Ownership
 In order to handle who may create, update and delete modules, the owners of the modules must be specified. A module can be owned by one or several individuals, or an association, or a combination of these. Module ownership is therefore defined like this:
 - **Module** the module that is owned.
