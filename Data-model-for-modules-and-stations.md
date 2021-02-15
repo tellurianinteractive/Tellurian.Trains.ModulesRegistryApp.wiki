@@ -19,5 +19,14 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 - **Is Signal** YES/NO where NO is default. Set YES if the module is a specific signal module that can be inserted some modules ahead/after a station.
 - **Is Turntable** YES/NO where NO is default. Set YES if the module/station has a turntable, of if its a separate turntable module.
 - **Is Duckunder** YES/NO where NO is default. Set YES if the module is suitable as a duckunder.
-- **Is Available** YES/NO where YES is default. Set NO if the module is not yet ready or temporary not available for some reason.
+- **Is Available** YES/NO where YES is default. Set NO if the module is not yet ready or temporary not available for some reason. If the module is a station or part of, the station will also appear as not availavbe.
+- **Part of station** is an optional reference to the *station* where the module is the station or a part of it.
 - **Note** Anything else of importance for using the module in a layout.
+
+### Stations
+In addition to the data about *modules* above, stations need more data:
+- **Full name** of station. It defaults to the module full name if the stations is only one module.
+- **Signature** is the short abbreviation for the station.
+- **Is Shadow** YES/NO where NO is default. Set YES if the station *may* be used as a *shadow station*.
+- **Is Junction** YES/NO where NO is default. This is simpler modules that is *not* a station but where the track divides.
+- **Is End** YES/NO where NO is default. Set YES if the station is an end station (no through tracks).
