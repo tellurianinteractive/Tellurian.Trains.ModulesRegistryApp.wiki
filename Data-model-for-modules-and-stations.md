@@ -8,7 +8,7 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 - **Scale** as the divisor, for example 87 means 1/87.
 - **Theme** for the module, for example US or European.
 - **Time period** Time period in a range of years that the module best represents.
-- **Length** as the track length, or average length for double track.
+- **Length** as the track length in real meters, or average length for double track.
 - **Radius** for curve modules (of modules with partial curve).
 - **Angle** for curve modules (of modules with partial curve).
 - **Number of through tracks** is how many parallel tracks there are: 1 = single track, 2=double track etc. You also specify this for end modules like shadow stations, even if the tracks is not *through*. 
@@ -32,3 +32,32 @@ In addition to the data about *modules* above, stations need more data:
 - **Is End** YES/NO where NO is default. Set YES if the station is an end station (no through tracks).
 - **Is in region** is an optional association with a *region*. In this case, the *region* is used for forwarding cargo when the station is *not* in the layout. When a station is in a *layout* shadow stations are often associated with one or several regions to forwards cargo to stations not present on the layout.
 
+#### Station Tracks
+As a minimum, all scheduled tracks must be defined.
+- **Designation** which is a track number or some other short identification.
+- **Display order** defines in which order tracks should be presented. Alphanumeric sort of *Designation* is not sufficient.
+- **Is Siding** YES/NO where NO is default. Set YES if this is not a main line track.
+- **Is Scheduled** YES/NO where YES is default. Only scheduled tracks will have scheduled arrivals and/or departures.
+- **Max Train Length** for the track in real meters (not scale meters).
+- **Platform Length** only of there is a platform at either side of the track. 
+- **Speed Limit** for the track.
+- **Usage Note** an optional short description of how the track is intended to be used.
+
+#### Station Customers
+A station may have zero or any number of cargo customers. Properties for each customer:
+- **Name** of customer.
+- **Opened Year** is the year from when the customer existed at the station. Optional.
+- **Closed Year** is the year from when the customer no longer existed at the station. Optional.
+- **Track or Area** is the default track or loading area where the customer ships and receive cargo. The track or area does not need to be defined as a *station track*, and it can be overridden for specific arriving or departing cargo.
+
+#### Station Customer Cargo
+For each station customer any number of inbound or outbound quantities of specific cargo can be defined:
+- **Type of Cargo** from a predefined set of cargo (maybe based on NHM-database?).
+- **Required Wagon Classes** is only specified to override default defined for the type of cargo.
+- **Direction** as *inbound*, *outbound*, *import*, *export*, the two latter suitable for harbours, terminals, etc.
+- **Operating Days** when shipping or expect receiving.
+- **Quantity** expressed as *wagons*, but prepared to be extended to *cubic metres*, *tonnes* or *pieces*. However, this requires detailed data about wagon capacity.
+- **Ready time** defines when either when cargo is ready to be shipped or when it is unloaded. This intended to be resolved when printing loading or unloading instructions on waybills.
+- **Track or Area** only if overriding default for customer.
+- **From Year** is the year from when this cargo apply. Optional.
+- **Upto Year** is the year from when this cargo no longer apply. Optional.
