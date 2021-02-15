@@ -8,7 +8,7 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 - **FREMO Number** if applicable.
 - **Scale** as the divisor, for example 87 means 1/87.
 - **Theme** for the module, for example US or European.
-- **Time Period** Time period in a range of years that the module best represents.
+- **Time Period** as a range of years that the module best represents.
 - **Length** as the track length in real meters, or average length for double track.
 - **Radius** for curve modules (of modules with partial curve).
 - **Angle** for curve modules (of modules with partial curve).
