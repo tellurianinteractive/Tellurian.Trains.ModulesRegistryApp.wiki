@@ -7,7 +7,6 @@ Any module owner is registered as a *person*. A person is not automatically a *u
 - **Email Addresses** is optional but required for sending *invitations* . This is a semicolon separated list.
 - **City Name**
 - **Country of Residence** selected from a list of supported countries.
-- **User** is set if the *person* is a user.
 
 ### User
 A *person* can be invited to be a user. Only administrators can send invitations, which are emails send to the persons email addresses.
