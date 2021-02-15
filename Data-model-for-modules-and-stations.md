@@ -9,9 +9,9 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 - **Scale** as the divisor, for example 87 means 1/87.
 - **Theme** for the module, for example US or European.
 - **Time Period** as a range of years that the module best represents.
-- **Length** as the track length in real meters, or average length for double track.
 - **Radius** for curve modules, using average radius for double track modules.
 - **Angle** for curve modules.
+- **Length** as the track length in real meters, or average length for double track.
 - **Number of Through Tracks** is how many parallel tracks there are: 1 = single track, 2=double track etc. You also specify this for end modules like shadow stations, even if the tracks is not *through*. 
 - **Has Normal Tracks** YES/NO where YES is default.
 - **Has Narrow Tracks** YES/NO where NO is default.
