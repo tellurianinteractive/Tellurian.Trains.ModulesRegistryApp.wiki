@@ -26,6 +26,9 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 - **DWG Drawing** of the module. There can be only one drawing of this type.
 - **SKP Drawing** of the module. There can be only one drawing of this type.
 - **PDF Document** with additional description of module. It is *NOT* a replacement for entering data. There can be only one document of this type.
+
+The *length* of the module will be (re)-calculated each time *angle* or *radius* is changed. You can then override the calculated length with any value.
+
 #### Module Ownership
 In order to handle who may create, update and delete modules, the owners of the modules must be specified. A module can be owned by one or several individuals, or an association, or a combination of these. Module ownership is therefore defined like this:
 - **Module** the module that is owned.
