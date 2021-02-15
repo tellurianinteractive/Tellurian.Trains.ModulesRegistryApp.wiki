@@ -12,7 +12,7 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 - **Length** as the track length in real meters, or average length for double track.
 - **Radius** for curve modules (of modules with partial curve).
 - **Angle** for curve modules (of modules with partial curve).
-- **Number of through tracks** is how many parallel tracks there are: 1 = single track, 2=double track etc. You also specify this for end modules like shadow stations, even if the tracks is not *through*. 
+- **Number of Through Tracks** is how many parallel tracks there are: 1 = single track, 2=double track etc. You also specify this for end modules like shadow stations, even if the tracks is not *through*. 
 - **Has Normal Tracks** YES/NO where YES is default.
 - **Has Narrow Tracks** YES/NO where NO is default.
 - **Is 2R** YES/NO where YES is default.
