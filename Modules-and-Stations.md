@@ -6,8 +6,8 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 ### Modules
 - **Full Name** of the module.
 - **FREMO Number** if applicable.
-- **Scale** as the divisor, for example 87 means 1/87.
-- **Standard** that the module is build after, depending on scale, e.g. *americaN*, *H0 Europa (NEM)* or non-FREMO standards.
+- **Scale** read [more](Scale-and-Standards).
+- **Standard** read [more](Scale-and-Standards).
 - **Theme** for the module, for example US or European.
 - **Time Period** as a range of years that the module best represents.
 - **Radius** for curve modules, using average radius for double track modules.
