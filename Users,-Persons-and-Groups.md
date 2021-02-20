@@ -4,14 +4,14 @@ Any module owner is registered as a *person*. A person is not automatically a *u
 - **First Name**
 - **Middle Name** is optional.
 - **Last Name**
-- **Email Addresses** is optional but required for sending *invitations* . This is a semicolon separated list.
+- **Email Addresses** is optional but required for sending *invitations* . There may be more than one email, each separated by a semicolon. The first (or only) email is used when sending an invitation.
 - **City Name**
 - **Country of Residence** selected from a list of supported countries.
 
 Note that a *person* can be registered with minimum his *name*, *city* and *country of residence* by administrators in order to maintain module data for that person. So in some way this registration must be part of an agreement when a person want to participate in a module meeting where the persons modules are used. However, a *person* that becomes a *user* can accept the terms of use himself.
 
 ### User
-A *person* can be invited to be a user. Only administrators can send invitations, which are emails send to the persons email addresses.
+A *person* can be invited to be a *user*. Only administrators can send invitations, which are emails send to the persons email addresses.
 When the invited person respond to the invitation, he can sign up by creating a password. 
 - **Email Address** is the username. 
 - **Object Id** is a required value to provide when signing up. It will also be reset when changing password.
@@ -31,4 +31,4 @@ A group is any set of people that has a reason to administer modules collectivel
 
 #### Group Member
 - **Is Group Administrator** YES/NO default NO. Gives the user right to add an remove members.
-- **Is Data Administrator** YES/NO default NO. Gives the user right to administer all members moddules.
+- **Is Data Administrator** YES/NO default NO. Gives the user right to administer data about all member's modules.
