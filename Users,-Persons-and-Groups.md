@@ -20,6 +20,8 @@ When the invited person respond to the invitation, he can sign up by creating a 
 - **Last Password Reset Time** is the last time the user registered a new password.
 - **Is Blocked** is set to YES if the user should be blocked for some reason.
 - **Hashed Password** with a one-way encryption.
+- **Is Country Administrator** let the user have access to all administrator functions within his country of residence.
+- **Is Global Administrator** lets the use have access to all administrator functions for any country.
 
 ### Group
 A group is any set of people that has a reason to administer modules collectively. The group may own modules and some group members are assigned to administrer both the group modules and the modules owned by group members.
