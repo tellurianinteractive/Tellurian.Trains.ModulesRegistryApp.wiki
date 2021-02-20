@@ -8,7 +8,7 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 - **FREMO Number** if applicable.
 - **Scale** read [more](Scale-and-Standards).
 - **Standard** read [more](Scale-and-Standards).
-- **Theme** for the module, for example US or European.
+- **Theme** for the module, in addition to the general definition in the *standard*.
 - **Time Period** as a range of years that the module best represents.
 - **Radius** for curve modules, using average radius for double track modules.
 - **Angle** for curve modules.
