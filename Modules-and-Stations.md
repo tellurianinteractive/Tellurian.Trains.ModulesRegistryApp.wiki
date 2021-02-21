@@ -21,7 +21,8 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 - **Is Signal** YES/NO where NO is default. Set YES if the module is a specific signal module that can be inserted some modules ahead/after a station.
 - **Is Turntable** YES/NO where NO is default. Set YES if the module/station has a turntable, of if its a separate turntable module.
 - **Is Duckunder** YES/NO where NO is default. Set YES if the module is suitable as a duckunder.
-- **Is Available** YES/NO where YES is default. Set NO if the module is not yet ready or temporary not available for some reason. If the module is a station or part of, the station will also appear as not availavbe.
+- **Function State** tells if the module *is under construction*, *ready for test*, *proved*
+- **Landscape State** tells in what degree the module has landscape; *none*, *preparing*, *partially applied*, *fully applied*
 - **Part of Station** is an optional reference to the *station* where the module is the station or a part of it.
 - **Note** Anything else of importance for using the module in a layout.
 - **DWG Drawing** of the module. There can be only one drawing of this type.
