@@ -3,7 +3,7 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 
 ## Data handled
 
-### Modules
+### Module
 - **Full Name** of the module.
 - **FREMO Number** if applicable.
 - **Scale** read [more](Scale-and-Standards).
@@ -24,6 +24,7 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 - **Is Turntable** YES/NO where NO is default. Set YES if the module/station has a turntable, of if its a separate turntable module.
 - **Is Duckunder** YES/NO where NO is default. Set YES if the module is suitable as a duckunder.
 - **Part of Station** is an optional reference to the *station* where the module is the station or a part of it.
+- **Is in Package**
 - **Note** Anything else of importance for using the module in a layout.
 - **DWG Drawing** of the module. There can be only one drawing of this type.
 - **SKP Drawing** of the module. There can be only one drawing of this type.
@@ -31,15 +32,28 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 
 The *length* of the module will be (re)-calculated each time *angle* or *radius* is changed. You can then override the calculated length with any value.
 
+#### Module Gable
+- **Gable Standard**, e.g. *B96-S*, *B88*, *Special* etc. Administrators can add gable standards as needed.
+- **Number of Tracks** passing the gable.
+- **Track Gauge** 
+
+#### Module Package
+A module package is a physical box with more than one module, or with a module with variant combination of parts.
+- **Package Name**
+- **Package Type** when is *AND* all modules in packade can be used at a *meeting*, when *OR* only one of the modules can be used at a *meeting*. The latter case is when a module has several variants. Each variant you enter as a separate module, but you put them in an *or*-package saying that the planner of the layout can only use one of the variants.
+
+There will be a *package* for all modules, and the default one will have the module's name. However, an owner may specify the package name, for example what the box is labelled. Submission modules to a *meeting* will be per *package*.
+
 #### Module Ownership
 In order to handle who may create, update and delete modules, the owners of the modules must be specified. A module can be owned by one or several individuals, or an association, or a combination of these. Module ownership is therefore defined like this:
 - **Module** the module that is owned.
 - **Personal Owner** or **Group Owner** which reference a *person* or a *group* respectively. A *group* as *persons* as members.
 - **Owner Share** expressed as the divisor. Example 2 means owning 1/2 and 3 means owning 1/3. In this way, any partial ownership can be specified without decimals.
+- **Is Primary** is used when several owners and makes the owner's *FREMO owner signature* as prefix for the module identity.
 
 It should be possible to transfer ownership to another *person* or *group*. In the case a personal owner don't want to administrer his modules, any person with *data management* permissions in the same group as the owner may also administer the module.
 
-### Stations
+### Station
 In addition to the data about *modules* above, stations need more data:
 - **Full Name** of station. It defaults to the module full name if the stations is only one module.
 - **Signature** is the short abbreviation for the station.
@@ -51,18 +65,19 @@ In addition to the data about *modules* above, stations need more data:
 
 Stations are the only modules where you will be able to record train arrival/departure times.
 
-#### Station Tracks
+#### Station Track
 As a minimum, all scheduled tracks must be defined.
 - **Designation** which is a track number or some other short identification.
 - **Display order** defines in which order tracks should be presented. Alphanumeric sort of *Designation* is not sufficient.
 - **Is Siding** YES/NO where NO is default. Set YES if this is not a main line track.
 - **Is Scheduled** YES/NO where YES is default. Only scheduled tracks will have scheduled arrivals and/or departures.
+- **Has Catenary** if the track as a real catenary.
 - **Max Train Length** for the track in real meters (not scale meters).
 - **Platform Length** only of there is a platform at either side of the track. 
 - **Speed Limit** for the track.
 - **Usage Note** an optional short description of how the track is intended to be used.
 
-#### Station Customers
+#### Station Customer
 A station may have zero or any number of cargo customers. Properties for each customer:
 - **Name** of customer.
 - **Opened Year** is the year from when the customer existed at the station. Optional.
