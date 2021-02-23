@@ -7,6 +7,10 @@ Any module owner is registered as a *person*. A person is not automatically a *u
 - **Email Addresses** is optional but required for sending *invitations* . There may be more than one email, each separated by a semicolon. The first (or only) email is used when sending an invitation.
 - **City Name**
 - **Country of Residence** selected from a list of supported countries.
+- **FREMO Owner Signature** used as prefix for module identity. Optional.
+- **FREMO Member Number** is optional. If given, this person is regarded as FREMO-member. 
+
+FREMO-properties can only be entered and edited by administrators.
 
 Note that a *person* can be registered with minimum his *name*, *city* and *country of residence* by administrators in order to maintain module data for that person. So in some way this registration must be part of an agreement when a person want to participate in a module meeting where the persons modules are used. However, a *person* that becomes a *user* can accept the terms of use himself.
 
