@@ -5,7 +5,7 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 
 ### Module
 - **Full Name** of the module.
-- **FREMO Number** if applicable.
+- **FREMO Number** if applicable. If provided, this is combined with the owning person's *FREMO owner signature* into a module identity.
 - **Scale** read [more](Scale-and-Standards).
 - **Standard** read [more](Scale-and-Standards).
 - **Theme** for the module, in addition to the general definition in the *standard*.
