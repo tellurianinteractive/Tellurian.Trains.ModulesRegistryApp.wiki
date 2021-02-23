@@ -24,7 +24,7 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 - **Is Turntable** YES/NO where NO is default. Set YES if the module/station has a turntable, of if its a separate turntable module.
 - **Is Duckunder** YES/NO where NO is default. Set YES if the module is suitable as a duckunder.
 - **Part of Station** is an optional reference to the *station* where the module is the station or a part of it.
-- **Is in Package**
+- **Is in Package** tells that the module is in a package with other modules or variant of the same module, see *module package* below.
 - **Note** Anything else of importance for using the module in a layout.
 - **DWG Drawing** of the module. There can be only one drawing of this type.
 - **SKP Drawing** of the module. There can be only one drawing of this type.
@@ -33,9 +33,9 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 The *length* of the module will be (re)-calculated each time *angle* or *radius* is changed. You can then override the calculated length with any value.
 
 #### Module Gable
+- **Gable Designation** is the short description of the gable, e.g. *1*, *2* or *East*, *West" or anything else the owner finds relevant.
 - **Gable Standard**, e.g. *B96-S*, *B88*, *Special* etc. Administrators can add gable standards as needed.
 - **Number of Tracks** passing the gable.
-- **Track Gauge** 
 
 #### Module Package
 A module package is a physical box with more than one module, or with a module with variant combination of parts.
