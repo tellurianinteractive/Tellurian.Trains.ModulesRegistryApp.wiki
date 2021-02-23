@@ -6,6 +6,7 @@ This is simply a number that are the denominator of the scale:
 ## Standard 
 Because a module standard often is dependent on scale, it will be modelled as such:
 - **Scale**
+- **Name** of standard.
 - **Preferred Theme** e.g. *Europe, Epoch 3-4*
 - **Track System** e.g. CODE 40
 - **Normal Track Gauge** in millimeters
