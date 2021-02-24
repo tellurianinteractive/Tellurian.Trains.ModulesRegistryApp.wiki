@@ -1,4 +1,4 @@
-### Meetings
+### Meeting
 A meeting is an occasion where one or several *layouts* are built and operated for some days at some location.
 - **Meeting Name** e.g. *9. FREMODern*
 - **City Name** of meeting.
