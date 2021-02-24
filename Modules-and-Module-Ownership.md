@@ -5,8 +5,8 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 
 ### Module
 - **Full Name** of the module.
-- **Configuration Designation** used as a suffix when a module has several configurations. Each configuration should be entered as a separate module, having the same name but each with a different *configuration designation*.
-- **Package Label** used if several modules are packed in one box, the label of the box is entered here.
+- **Configuration Designation** used as a suffix when a module has several configurations. Each configuration should be entered as a separate module, having the same name but each with a different *configuration designation*. Read more below.
+- **Package Label** used if several modules are packed in one box, the label of the box is entered here. Read more below.
 - **FREMO Number** if applicable. If provided, this is combined with the owning person's *FREMO owner signature* into a FREMO module identity.
 - **Scale** read [more](Scale-and-Standards).
 - **Standard** read [more](Scale-and-Standards).
@@ -31,10 +31,16 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 - **DWG Drawing** of the module. There can be only one drawing of this type.
 - **SKP Drawing** of the module. There can be only one drawing of this type. 
 - **PDF Document** with additional description of module, including any images. It is *not* a replacement for entering data. There can be only one document of this type.
+
 > A *module configuration* is used when a module has sections that can be combined in more than one way.
 > A module may have optional sections that influences the length and shape of the module.
 > - Example: A module consists of four sections A, B, C and D. The gables between A-B, B-C and C-D are special, while gables at A and D are standard. 
 This module will have up to four configurations: A-D, A-B-D, A-C-D and A-B-C-D. Each configuration need to be entered as a separate module with separate drawings. But each of these modules should have the same name, and only differ by its *configuration designation*.
+
+> A *module package** is a physical box containing one or several *modules*. 
+It is identified with the *label* of the box.
+When submitting modules to a *meeting*, it is always the *module package* that is submitted.
+When submitting a module with several *module configurations*, this will also be a package, but with the restriction that only one *module configuration* may be used, excluding the other ones.
 
 #### Module Gable
 - **Gable Designation** is the short description of the gable, e.g. *1*, *2* or *East*, *West" or anything else the owner finds relevant.
