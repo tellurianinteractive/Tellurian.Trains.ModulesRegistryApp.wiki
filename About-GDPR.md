@@ -14,7 +14,7 @@ This means that the visibility of personal data, including owned modules are ver
 - A *group administrator* can add/remove members in the group and maintain all modules owned by persons that are member of the group.
 - A *country administrator* can maintain groups in the country and maintain all modules owned by persons that are member of these groups.
 - A *global administrator* can maintain groups in all countries and all modules.
-- A *meeting organizer** can maintain all submitted modules, which is needed to make corrections.
+- A *meeting organizer* can maintain all submitted modules, which is needed to make corrections.
 
 ### User Consent
 A *user* that log into the application must agree to the *terms of use*. This is the personal consent for a *user*.
