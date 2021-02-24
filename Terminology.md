@@ -6,6 +6,9 @@ This is an overview over current terminology used in the scheduling tool.
 |**Meeting**| A meeting is an occasion where one or several *layouts* are built and operated for some days at some location.
 |**Module**| A unit of track, optionally with landscape, built according some standard. A *module* can consist of one or several physical *module sections*. 
 |**Module Configuration**| A special setup/variant of a module, where some *module sections* can be omitted or added or combined in other ways.
+|**Module Ownership**| One or several *persons* or a *group* that owns a *module*.
 |**Module Package**| A physical box that contains one or several *modules*.
 |**Module Section**| A *module* consists of one or several sections. Each section is an atomic unit.
 |**Module Submission**| A *module package* submitted to a specific *layout* at a specific *meeting*.
+|**Person**| Someone that may own *modules*.
+|**User**| A *person* that can log in to *The Module Registry* and maintain *modules*.
