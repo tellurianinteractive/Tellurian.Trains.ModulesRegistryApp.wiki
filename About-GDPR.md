@@ -15,3 +15,13 @@ This means that the visibility of personal data, including owned modules are ver
 - A *country administrator* can maintain groups in the country and all modules owned by persons that are member of these groups.
 - A *global administrator* can maintain groups in all countries and all modules.
 - A *meeting organizer** can maintain all submitted modules, which is needed to make corrections.
+
+### User Consent
+A *user* that log into the application must agree to the *terms of use*. This is the personal consent for a *user*.
+
+A *user* with *administrator rights* may register other *persons* as owner of *modules*. 
+In order to do so, the *user* must have that person's consent.
+The *user* can get this consent in several ways:
+- By personal consent from the person in question.
+- By specifying conditions for membership in a club or community.
+- By specifying conditions for participating in a module meeting.
