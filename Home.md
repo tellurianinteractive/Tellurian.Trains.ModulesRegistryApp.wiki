@@ -8,6 +8,8 @@ Modules are build in different scales, themes and track standards.
 The app is intended to handle all these aspects of *model railway modules* for any user within Europe.
 It will be translated to new languages as required and assisted by the community.
 
+The application is under development and this WIKI serves as a specification of what to achieve.
+
 Read more:
 - Concepts for [Users, Persons and Groups](Users,-Persons-and-Groups)
 - Concepts for [Scale and Standards](Scale-and-Standards)
