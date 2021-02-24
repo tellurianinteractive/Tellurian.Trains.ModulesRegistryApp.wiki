@@ -5,7 +5,9 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 
 ### Module
 - **Full Name** of the module.
-- **FREMO Number** if applicable. If provided, this is combined with the owning person's *FREMO owner signature* into a module identity.
+- **Configuration Designation** used as a suffix when a module has several configurations. Each configuration should be entered as a separate module, having the same name but each with a different *configuration designation*.
+- **Package Name** used if several modules are packed in one box, the name of the box is entered here.
+- **FREMO Number** if applicable. If provided, this is combined with the owning person's *FREMO owner signature* into a FREMO module identity.
 - **Scale** read [more](Scale-and-Standards).
 - **Standard** read [more](Scale-and-Standards).
 - **Theme** for the module, in addition to the general definition in the *standard*.
@@ -14,33 +16,25 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 - **Landscape State** tells in what degree the module has landscape; *none*, *preparing*, *partially applied*, *fully applied simple*, *fully applied detailed* or *not applicable*.
 - **Radius** for curve modules, using average radius for double track modules.
 - **Angle** for curve modules.
-- **Length** as the track length in real meters, or average length for double track.
+- **Length** as the track length in real meters, or average length for double track. The *length* of the module will be (re)-calculated each time *angle* or *radius* is changed. You can then override the calculated length with any value.
 - **Number of Through Tracks** is how many parallel tracks there are: 1 = single track, 2=double track etc. You also specify this for end modules like shadow stations, even if the tracks is not *through*. 
 - **Has Normal Tracks** YES/NO where YES is default.
 - **Has Narrow Tracks** YES/NO where NO is default.
 - **Is 2R** YES/NO where YES is default.
 - **Is 3R** YES/NO where NO is default. Applies only to 1/87 normal track modules. Some modules can be operated in both 2R and 3R mode.
 - **Is Signal** YES/NO where NO is default. Set YES if the module is a specific signal module that can be inserted some modules ahead/after a station.
-- **Is Turntable** YES/NO where NO is default. Set YES if the module/station has a turntable, of if its a separate turntable module.
+- **Has Signal Shaft** YES/NO where NO is default. Set YES if the module has a signal shaft where signals can be mounted.
+- **Has Turntable** YES/NO where NO is default. Set YES if the module/station has a turntable, or if its a separate turntable module.
 - **Is Duckunder** YES/NO where NO is default. Set YES if the module is suitable as a duckunder.
 - **Part of Station** is an optional reference to the *station* where the module is the station or a part of it.
-- **Is in Package** tells that the module is in a package with other modules or variant of the same module, see *module package* below.
 - **Note** Anything else of importance for using the module in a layout.
 - **DWG Drawing** of the module. There can be only one drawing of this type.
-- **SKP Drawing** of the module. There can be only one drawing of this type.
-- **PDF Document** with additional description of module. It is *NOT* a replacement for entering data. There can be only one document of this type.
-
-The *length* of the module will be (re)-calculated each time *angle* or *radius* is changed. You can then override the calculated length with any value.
+- **SKP Drawing** of the module. There can be only one drawing of this type. 
+- **PDF Document** with additional description of module, including any images. It is *not* a replacement for entering data. There can be only one document of this type.
 
 #### Module Gable
 - **Gable Designation** is the short description of the gable, e.g. *1*, *2* or *East*, *West" or anything else the owner finds relevant.
 - **Gable Standard**, e.g. *B96-S*, *B88*, *Special* etc. Administrators can add gable standards as needed.
-- **Number of Tracks** passing the gable.
-
-#### Module Package
-A module package is a physical box with more than one module, or with a module with variant combination of parts.
-- **Package Name**
-- **Package Type** when is *AND* all modules in packade can be used at a *meeting*, when *OR* only one of the modules can be used at a *meeting*. The latter case is when a module has several variants. Each variant you enter as a separate module, but you put them in an *or*-package saying that the planner of the layout can only use one of the variants.
 
 There will be a *package* for all modules, and the default one will have the module's name. However, an owner may specify the package name, for example what the box is labelled. Submission modules to a *meeting* will be per *package*.
 
