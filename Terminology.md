@@ -20,5 +20,5 @@ This is an overview over current terminology used in the scheduling tool.
 |**Scale**| The build size of the *module* compared to the original.
 |**Station**| A *module* that are a place where recording of train timing is necessary. The smallest station is a simple junction.
 |**Station Track**| At minimum, all *scheduled tracks* must be specified. Only *scheduled tracks* will be used in the plan. Other tracks and loading areas are not allocated to scheduled trains.
-|**Station Cargo Customer**| Each station may have any number of *cargo customer*s. A *cargo customer* may exist only between certain years to reflect the epoch of the meeting. Each *cargo customer* may have arriving and/or departing *cargo*. For type of *cargo* you specify quantity, weekdays and part of day when loaded (for departing cargo) and unloaded (for arriving cargo).
+|**Station Cargo Customer**| Each station may have any number of *cargo customer*s. A *cargo customer* may exist only between certain years to reflect the epoch of the meeting. Each *cargo customer* may have arriving and/or departing *cargo*, defined with *quantity*, *weekdays* and optional *time of day* when loading is ready (for departing cargo) and unloading is ready (for arriving cargo).
 |**User**| A *person* that can log in to *The Module Registry* and maintain *modules*.
