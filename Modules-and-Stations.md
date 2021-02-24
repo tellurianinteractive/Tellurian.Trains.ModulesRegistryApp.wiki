@@ -31,12 +31,15 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 - **DWG Drawing** of the module. There can be only one drawing of this type.
 - **SKP Drawing** of the module. There can be only one drawing of this type. 
 - **PDF Document** with additional description of module, including any images. It is *not* a replacement for entering data. There can be only one document of this type.
+> A *module configuration* is used when a module has sections that can be combined in more than one way.
+> A module may have optional sections that influences the length and shape of the module.
+> - Example: A module consists of four sections A, B, C and D. The gables between A-B, B-C and C-D are special, while gables at A and D are standard. 
+This module will have up to four configurations: A-D, A-B-D, A-C-D and A-B-C-D. Each configuration need to be entered as a separate module with separate drawings. But each of these modules should have the same name, and only differ by its *configuration designation*.
 
 #### Module Gable
 - **Gable Designation** is the short description of the gable, e.g. *1*, *2* or *East*, *West" or anything else the owner finds relevant.
 - **Gable Standard**, e.g. *B96-S*, *B88*, *Special* etc. Administrators can add gable standards as needed.
 
-There will be a *package* for all modules, and the default one will have the module's name. However, an owner may specify the package name, for example what the box is labelled. Submission modules to a *meeting* will be per *package*.
 
 #### Module Ownership
 In order to handle who may create, update and delete modules, the owners of the modules must be specified. A module can be owned by one or several individuals, or an association, or a combination of these. Module ownership is therefore defined like this:
