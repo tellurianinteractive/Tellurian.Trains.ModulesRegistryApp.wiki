@@ -6,7 +6,7 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 ### Module
 - **Full Name** of the module.
 - **Configuration Designation** used as a suffix when a module has several configurations. Each configuration should be entered as a separate module, having the same name but each with a different *configuration designation*.
-- **Package Name** used if several modules are packed in one box, the name of the box is entered here.
+- **Package Label** used if several modules are packed in one box, the label of the box is entered here.
 - **FREMO Number** if applicable. If provided, this is combined with the owning person's *FREMO owner signature* into a FREMO module identity.
 - **Scale** read [more](Scale-and-Standards).
 - **Standard** read [more](Scale-and-Standards).
