@@ -2,6 +2,9 @@ This is an overview over current terminology used in the scheduling tool.
 
 | Term | Definition |
 | :--- | :--------- |
+|**Country**| An administrative unit. *Persons* and *groups* always belong to a country.
+|**Country Administrator**| A *user* than can manage all data for all *persons*, *groups* located in the country and *modules* owned by these *persons* and *groups*.
+|**Global Administrator**| A *user* than can manage all data for all *persons*, *groups* and *modules* owned by these *persons* and *groups*.
 |**Group**| Any set of people that has a reason to administer *modules* collectively.
 |**Group Administrator**| A *group member** that can add/remove *group members* and/or may create/edit any of the *group members* *modules*.
 |**Group Member**| A *person* assigned to a *group* that lets a *group administrator* manage the *person's* *modules*.
