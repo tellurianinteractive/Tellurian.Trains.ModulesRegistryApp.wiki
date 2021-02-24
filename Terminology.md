@@ -2,5 +2,8 @@ This is an overview over current terminology used in the scheduling tool.
 
 | Term | Definition |
 | :--- | :--------- |
+|**Layout**|A planning unit where all tracks planned and operated as one unit. It can have both normal- and narrow track parts, ferries etc.
 |**Module**| A unit of track, optionally with landscape, built according some standard. A *module* can consist of one or several physical *module sections*. 
 |**Module Configuration**| A special setup/variant of a module, where some *module sections* can be omitted or added or combined in other ways.
+|**Module Package**| A physical box that contains one or several *modules*.
+|**Module Section**| A *module* consists of one or several sections. Each section is an atomic unit.
