@@ -37,10 +37,10 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 > - Example: A module consists of four sections A, B, C and D. The gables between A-B, B-C and C-D are special, while gables at A and D are standard. 
 This module will have up to four configurations: A-D, A-B-D, A-C-D and A-B-C-D. Each configuration need to be entered as a separate module with separate drawings. But each of these modules should have the same name, and only differ by its *configuration designation*.
 
-> A *module package** is a physical box containing one or several *modules*. 
+> A *module package* is a physical box containing one or several *modules*. 
 It is identified with the *label* of the box.
 When submitting modules to a *meeting*, it is always the *module package* that is submitted.
-When submitting a module with several *module configurations*, this will also be a package, but with the restriction that only one *module configuration* may be used, excluding the other ones.
+When submitting a module with several *module configurations*, this will also be submitted as a package, but with the restriction that only one *module configuration* in the package may be used, excluding the other ones.
 
 #### Module Gable
 - **Gable Designation** is the short description of the gable, e.g. *1*, *2* or *East*, *West" or anything else the owner finds relevant.
