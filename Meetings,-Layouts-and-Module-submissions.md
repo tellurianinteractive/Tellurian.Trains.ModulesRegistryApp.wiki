@@ -9,7 +9,8 @@ Is all tracks planned and operated as unit. It can have both normal- and narrow 
 - **Layout Name** to differ it from other layouts at the same meeting.
 
 ### Module Submission
-Are *module packages* submitted to a specific *layout* at a specific *meeting*. Modules can be submitted according one of the principle below:
+Are *module packages* submitted to a specific *layout* at a specific *meeting*.
+Module packages can be submitted according one of the principle below:
 - **As one in a set of *module configurations***. The layout planner selects one *module configuration* which excludes the other one(s).
 - **As all modules in a *package***. The layout planner can use any or all of the modules in the *package*.
 
