@@ -10,6 +10,7 @@ This is an overview over current terminology used in the scheduling tool.
 |**Group Member**| A *person* assigned to a *group* that lets a *group administrator* manage the *person's* *modules*.
 |**Layout**| A planning unit where all tracks planned and operated as one unit. It can have both normal- and narrow track parts, ferries etc.
 |**Meeting**| A meeting is an occasion where one or several *layouts* are built and operated for some days at some location.
+|**Meeting Organizer**| One or several *users* promoted to organize a *meeting*.
 |**Module**| A unit of track, optionally with landscape, built according some standard. A *module* can consist of one or several physical *module sections*. 
 |**Module Configuration**| A special setup/variant of a module, where some *module sections* can be omitted or added or combined in other ways.
 |**Module Ownership**| One or several *persons* or a *group* that owns a *module*.
