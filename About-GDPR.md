@@ -1,0 +1,17 @@
+### What is GDPR?
+The *General Data Protection Regulation* (GDPR) is a regulation in EU law on data protection and privacy in the European Union (EU) and the European Economic Area (EEA). The GDPR's primary aim is to give individuals control over their personal data and to simplify the regulatory environment for international business by unifying the regulation within the EU. Read more about [GDPR on Wikipedia](https://en.wikipedia.org/wiki/General_Data_Protection_Regulation).
+
+### Handling personal data
+In *The Modules Registry* personal data is not available publicly.
+- Only *logged in users* have access to data according to the rights given.
+- Some users are promoted to *administrators*, and there are three levels of rights: *global*, *country* and *group*.
+- Only *administrators* have access to enter and modify personal data in the context they have rights.
+- Only *administrators*, *meeting organizer* and *module owners* can see any personal data and the modules owned by a person, and only in the context or their role.
+- Personal data are *full name*, *city of residence*, *country of residence* and optionally *email* and *FREMO owner signature*.
+
+This means that the visibility of personal data, including owned modules are very restricted, without compromising flexibility. 
+- Any *user* can maintain their own modules.
+- A *group administrator* can maintain all modules owned by persons that are member of the group.
+- A *country administrator* can maintain groups in the country and all modules owned by persons that are member of these groups.
+- A *global administrator* can maintain groups in all countries and all modules.
+- A *meeting organizer** can maintain all submitted modules, which is needed to make corrections.
