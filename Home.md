@@ -11,5 +11,6 @@ It will be translated to new languages as required and assisted by the community
 Read more:
 - Concepts for [Users, Persons and Groups](Users,-Persons-and-Groups)
 - Concepts for [Scale and Standards](Scale-and-Standards)
-- Data model for [Modules and Stations](Modules-and-Stations)
+- Concepts for [Modules and Stations](Modules-and-Stations)
+- Concepts for [Meetings, Layouts and Module Submissions](Meetings,-Layouts-and-Module-submissions)
 
