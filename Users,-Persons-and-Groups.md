@@ -7,12 +7,11 @@ Any module owner is registered as a *person*. A person is not automatically a *u
 - **Email Addresses** is optional but required for sending *invitations* . There may be more than one email, each separated by a semicolon. The first (or only) email is used when sending an invitation.
 - **City Name**
 - **Country of Residence** selected from a list of supported countries.
-- **FREMO Owner Signature** used as prefix for module identity. Optional.
-- **FREMO Member Number** is optional. If given, this person is regarded as FREMO-member. 
+- **FREMO Owner Signature** used as prefix for module identity. Optional. If given, this person is regarded as FREMO-member. 
 
-FREMO-properties can only be entered and edited by administrators.
+Personal data can only be added or edited by an administrator (global, country or group).
 
-Note that a *person* can be registered with minimum his *name*, *city* and *country of residence* by administrators in order to maintain module data for that person. So in some way this registration must be part of an agreement when a person want to participate in a module meeting where the persons modules are used. However, a *person* that becomes a *user* can accept the terms of use himself.
+> GDPR note: Note that a *person* can be registered with minimum his *name*, *city* and *country of residence* by administrators in order to maintain module data for that person. So in some way this registration must be part of an agreement when a person want to participate in a module meeting where the persons modules are used. However, a *person* that becomes a *user* can accept the terms of use himself.
 
 ### User
 A *person* can be invited to be a *user*. Only administrators can send invitations, which are emails send to the persons email addresses.
@@ -32,7 +31,7 @@ A group is any set of people that has a reason to administer modules collectivel
 - **Category** of group: *non-profit association* or *community*. The first has an official registration but the latter has not.
 - **Full Name** is the official full name for the group.
 - **Short Name** is max 10 characters, for example the abbreviation of the full name.
-- **City Name** of where the group has its residence or most of its members.
+- **City or Region Name** of where the group has its residence or most of its members.
 - **Country of Residence** selected from a list of supported countries. Note that a group can only have members from the same country.
 
 #### Group Member
