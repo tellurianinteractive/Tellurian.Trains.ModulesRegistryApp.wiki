@@ -15,6 +15,7 @@ This is an overview over current terminology used in the scheduling tool.
 |**Module Ownership**| One or several *persons* or a *group* that owns a *module*.
 |**Module Package**| A physical box that contains one or several *modules*.
 |**Module Section**| A *module* consists of one or several sections. Each section is an atomic unit.
-|**Module Submission**| A *module package* submitted to a specific *layout* at a specific *meeting*. Anyone that have right to modify *modules* may also submit the *module* to a *meeting*.
+|**Module Standard**| The specification after which the *module* is build and operated.|**Module Submission**| A *module package* submitted to a specific *layout* at a specific *meeting*. Anyone that have right to modify *modules* may also submit the *module* to a *meeting*.
+|**Scale**| The build size of the *module* compared to the original.
 |**Person**| Someone that may own *modules*.
 |**User**| A *person* that can log in to *The Module Registry* and maintain *modules*.
