@@ -8,3 +8,4 @@ This is an overview over current terminology used in the scheduling tool.
 |**Module Configuration**| A special setup/variant of a module, where some *module sections* can be omitted or added or combined in other ways.
 |**Module Package**| A physical box that contains one or several *modules*.
 |**Module Section**| A *module* consists of one or several sections. Each section is an atomic unit.
+|**Module Submission**| A *module package* submitted to a specific *layout* at a specific *meeting*.
