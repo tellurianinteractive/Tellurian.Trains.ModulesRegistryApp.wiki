@@ -22,7 +22,7 @@ This means that the visibility of personal data, including owned modules are ver
 A *user* that log into the application must agree to the *terms of use*. This is the personal consent for a *user*.
 
 A *user* with *administrator rights* may register other *persons* as owner of *modules*. 
-In order to do so, the *user* must have that person's consent.
+In order to do so, the *user* must have that person's consent, and is also responsible for getting that consent.
 The *user* can get this consent in several ways:
 - By personal consent from the person in question.
 - By specifying conditions for membership in a club or community.
