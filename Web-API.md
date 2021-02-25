@@ -12,7 +12,7 @@ Filtering on some common properties can be supported, for example *stations only
 - Formats suitable for importing into spreadsheet applications such as CSV.
 
 ### Protocols
-- Standard *https* GET requests, example *https<span></span>://modulesregistry.eu/modules/h0?stationsonly=true*.
+- Standard *https* GET requests, example *https<span></span>://moduleregistry.eu/modules/h0?stationsonly=true*.
 
 ### Protection
 - Only accessible over *https*.
