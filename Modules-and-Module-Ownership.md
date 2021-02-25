@@ -32,16 +32,16 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 - **SKP Drawing** of the module. There can be only one drawing of this type. 
 - **PDF Document** with additional description of module, including any images. It is *not* a replacement for entering data. There can be only one document of this type.
 
+> A *module package* is a physical box containing one or several *modules*. 
+It is identified with the *label* of the box.
+When submitting modules to a *meeting*, it is always the *module package* that is submitted.
+When submitting a module with several *module configurations*, this will also be submitted as a package, but with the restriction that only one *module configuration* in the package may be used, excluding the other ones.
+
 > A *module configuration* is used when a module has sections that can be combined in more than one way.
 > A module may have optional sections that influences the length and shape of the module.
 > - Example: A module consists of four straight sections A, B, C and D. The gables between A-B, B-C and C-D are special, while gables at A and D are standard. 
 This module will have up to four configurations: A-D, A-B-D, A-C-D and A-B-C-D. Each configuration need to be entered as a separate module with separate drawings. But each of these modules should have the same name, and only differ by its *configuration designation*.
 > - Example: For a curve module with the same number of sections, the number of configurations can be higher, because a single curve often can be used as both a left and right turn. In an extreme case this will result in the following configurations; A-D, A-BL-D, A-BR-D, A-CL-D, A-CR-D, A-BL-CL-D, A-BL-CR-D, A-BR-CL-D, A-BR-CR-D, A-CL-BL-D, A-CL-BR-D, A-CR-BL-D and A-CR-BR-D. It is unrealistic to enter all these configurations as separate modules. Maybe a *package* with the four module is a better choice in this case.
-
-> A *module package* is a physical box containing one or several *modules*. 
-It is identified with the *label* of the box.
-When submitting modules to a *meeting*, it is always the *module package* that is submitted.
-When submitting a module with several *module configurations*, this will also be submitted as a package, but with the restriction that only one *module configuration* in the package may be used, excluding the other ones.
 
 #### Module Gable
 - **Gable Designation** is the short description of the gable, e.g. *1*, *2* or *East*, *West" or anything else the owner finds relevant.
