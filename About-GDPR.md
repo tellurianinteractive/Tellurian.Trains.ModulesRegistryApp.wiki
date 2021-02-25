@@ -41,4 +41,4 @@ The following properties are stored about *users*, i.e. persons that can login t
 ### Transparency
 All application code for *the application* is *open source*. 
 The frameworks that the code is built on are used are also *open source*; *.NET*, *ASP.NET*, *Blazor* and *Entity Framework*.
-*The application* uses the following proprietary services: *Microsoft Azure App Services*, *Microsoft Azure Sql Server*, *Twilio SendGrid*
+*The application* uses the following proprietary services: *Microsoft Azure App Services*, *Microsoft Azure Sql Server*, and *Twilio SendGrid*.
