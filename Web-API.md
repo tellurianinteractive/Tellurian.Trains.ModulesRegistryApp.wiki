@@ -8,8 +8,8 @@ So an API to get data will be needed.
 Filtering on some common properties can be supported, for example *stations only*.
 
 ### Possible Formats
-- Standard formats as JSON and XML
-- Formats suitable for importing into spreadsheet applications such as CSV.
+- Standard formats as JSON and XML. This will be hierarchical structured data. 
+- Formats suitable for importing into spreadsheet applications such as CSV. This will be flattened record oriented data.
 
 ### Protocols
 - Standard *https* GET requests, example 
