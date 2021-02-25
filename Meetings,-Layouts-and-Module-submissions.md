@@ -7,6 +7,8 @@ A meeting is an occasion where one or several *layouts* are built and operated f
 ### Layout
 Is all tracks planned and operated as unit. It can have both normal- and narrow track parts, ferries etc.
 - **Layout Name** to differ it from other layouts at the same meeting.
+- **Scale** of layout.
+- **Theme** of layout that may restrict what modules that are welcome.
 
 ### Module Submission
 Are *module packages* submitted to a specific *layout* at a specific *meeting*.
