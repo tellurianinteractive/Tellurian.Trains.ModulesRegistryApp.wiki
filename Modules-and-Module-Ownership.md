@@ -4,26 +4,28 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 ## Data handled
 
 ### Module
-- **Full Name** of the module.
+- **Full Name** of the module. This has not to be the *FREMO-identity*, because it will be deducted from other data.
 - **Configuration Label** used as a suffix when a module has several configurations. Each configuration should be entered as a separate module, having the same name but each with a different *configuration labels*. Read more below.
 - **Package Label** used if several modules are packed in one box, the label of the box is entered here. Read more below.
 - **FREMO Number** if applicable. If provided, this is combined with the owning person's *FREMO owner signature* into a FREMO module identity.
+- **Number of Sections** that the module consists of.
 - **Scale** read [more](Scale-and-Standards).
 - **Standard** read [more](Scale-and-Standards).
 - **Theme** for the module, in addition to the general definition in the *standard*.
-- **Time Period** as a range of years that the module best represents.
+- **Represents Time Period** as a range of years that the module best represents.
 - **Function State** tells if the module *planned*, *is under construction*, *under repair*, *ready to test*, *tested* or *approved*.
 - **Landscape State** tells in what degree the module has landscape; *none*, *preparing*, *partially applied*, *fully applied simple*, *fully applied detailed* or *not applicable*.
 - **Radius** for curve modules, using average radius for double track modules.
 - **Angle** for curve modules.
 - **Length** as the track length in real meters, or average length for double track. The *length* of the module will be (re)-calculated each time *angle* or *radius* is changed. You can then override the calculated length with any value.
 - **Number of Through Tracks** is how many parallel tracks there are: 1 = single track, 2=double track etc. You also specify this for end modules like shadow stations, even if the tracks is not *through*. 
+- **Max Speed** in km/h for trains passing the module.
+- **Signal Option** NO/OPTIONAL/FIXED. Set OPTIONAL if the module has a signal shaft where signals can be mounted.
+- **Catenary Option** NO/OPTIONAL/FIXED. Set OPTIONAL if the catenary can be removed.
 - **Has Normal Tracks** YES/NO where YES is default.
 - **Has Narrow Tracks** YES/NO where NO is default.
 - **Is 2R** YES/NO where YES is default.
 - **Is 3R** YES/NO where NO is default. Applies only to 1/87 normal track modules. Some modules can be operated in both 2R and 3R mode.
-- **Is Signal** YES/NO where NO is default. Set YES if the module is a specific signal module that can be inserted some modules ahead/after a station.
-- **Has Signal Shaft** YES/NO where NO is default. Set YES if the module has a signal shaft where signals can be mounted.
 - **Has Turntable** YES/NO where NO is default. Set YES if the module/station has a turntable, or if its a separate turntable module.
 - **Is Duckunder** YES/NO where NO is default. Set YES if the module is suitable as a duckunder.
 - **Part of Station** is an optional reference to the *station* where the module is the station or a part of it.
