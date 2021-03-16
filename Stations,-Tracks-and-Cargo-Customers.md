@@ -15,9 +15,9 @@ As a minimum, all scheduled tracks must be defined.
 - **Display order** defines in which order tracks should be presented. Alphanumeric sort of *Designation* is not sufficient.
 - **Is Siding** YES/NO where NO is default. Set YES if this is not a main line track.
 - **Is Scheduled** YES/NO where YES is default. Only scheduled tracks will have scheduled arrivals and/or departures.
-- **Has Catenary** if the track as a real catenary.
+- **Is Electrified** if the track is considered to be electrified.
 - **Max Train Length** for the track in real meters (not scale meters).
-- **Platform Length** only of there is a platform at either side of the track. 
+- **Platform Length** only of there is a platform at either side of the track. If there are platforms on both sides, use the length of the longest.
 - **Speed Limit** for the track.
 - **Usage Note** an optional short description of how the track is intended to be used.
 
@@ -40,7 +40,7 @@ For each station customer any number of inbound or outbound quantities of specif
 - **Track or Area** only if overriding default for customer.
 - **Track or Area Color** if overriding default for customer.
 - **From Year** is the year from when this cargo apply. Optional.
-- **Upto Year** is the year from when this cargo no longer apply. Optional.
+- **UpTo Year** is the year from when this cargo no longer apply. Optional.
 
 You find more information of how data about *station customers* are intended to be used i the 
 [documentation of the timetable planning app](https://github.com/tellurianinteractive/Tellurian.Trains.TimetablePlanningApp/wiki/Handling-Cargo).
