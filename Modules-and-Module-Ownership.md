@@ -30,8 +30,8 @@ Modules, some of them stations, form the layout. For layout planning it is neces
 - **Is Duckunder** YES/NO where NO is default. Set YES if the module is suitable as a duckunder.
 - **Part of Station** is an optional reference to the *station* where the module is the station or a part of it.
 - **Note** Anything else of importance for using the module in a layout.
-- **DWG Drawing** of the module. There can be only one drawing of this type.
-- **SKP Drawing** of the module. There can be only one drawing of this type. 
+- **DWG Drawing** is an *AutoCad* drawing of the module. There can be only one drawing of this type.
+- **SKP Drawing** is a *SketchUp* drawing of the module. There can be only one drawing of this type. 
 - **PDF Document** with additional description of module, including any images. It is *not* a replacement for entering data. There can be only one document of this type.
 
 > A *module package* is a physical box containing one or several *modules*. 
