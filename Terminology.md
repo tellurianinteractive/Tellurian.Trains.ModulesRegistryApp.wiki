@@ -6,7 +6,7 @@ This is an overview over current terminology used in the scheduling tool.
 |**Country Administrator**| A *user* than can manage all data for all *persons*, *groups* located in the country and *modules* owned by these *persons* and *groups*.
 |**Global Administrator**| A *user* than can manage all data for all *persons*, *groups* and *modules* owned by these *persons* and *groups*.
 |**Group**| Any set of people that have a reason to administer *modules* collectively.
-|**Group Administrator**| A *group member** that can add/remove *group members* and/or may create/edit any of the *group members* *modules*.
+|**Group Administrator**| A *group member* that can add/remove *group members* and/or may create/edit any of the *group members* *modules*.
 |**Group Member**| A *person* assigned to a *group* that lets a *group administrator* manage the *person's* *modules*.
 |**Layout**| A planning unit where all tracks planned and operated as one unit. It can have both normal- and narrow track parts, ferries etc.
 |**Meeting**| A meeting is an occasion where one or several *layouts* are built and operated for some days at some location.
