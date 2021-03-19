@@ -14,7 +14,7 @@ Personal data can only be added or edited by an administrator (global, country o
 > GDPR note: Note that a *person* can be registered with minimum his *name*, *city* and *country of residence* by administrators in order to maintain module data for that person. So in some way this registration must be part of an agreement when a person want to participate in a module meeting where the persons modules are used. However, a *person* that becomes a *user* can accept the terms of use himself.
 
 ### User
-A *person* can be invited to be a *user*. Only administrators can send invitations, which are emails send to the persons email addresses.
+A *person* can be invited to become a *user*. Only administrators can send invitations, which are emails send to the persons email addresses.
 When the invited person respond to the invitation, he can sign up by creating a password. 
 - **Email Address** is the username. 
 - **Object Id** is a required value to provide when signing up. It will also be reset when changing password.
@@ -35,5 +35,6 @@ A group is any set of people that has a reason to administer modules collectivel
 - **Country of Residence** selected from a list of supported countries. Note that a group can only have members from the same country.
 
 #### Group Member
+Any *person* can be added as a *group member*. Only administrators can add persons to groups. 
 - **Is Group Administrator** YES/NO default NO. Gives the user right to add an remove members.
 - **Is Data Administrator** YES/NO default NO. Gives the user right to administer data about all member's modules.
