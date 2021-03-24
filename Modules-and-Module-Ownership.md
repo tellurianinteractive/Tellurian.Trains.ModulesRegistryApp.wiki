@@ -45,10 +45,11 @@ When submitting a module with several *module configurations*, this will also be
 This module will have up to four configurations: A-D, A-B-D, A-C-D and A-B-C-D. Each configuration need to be entered as a separate module with separate drawings. But each of these modules should have the same name, and only differ by its *configuration designation*.
 > - Example: For a curve module with the same number of sections, the number of configurations can be higher, because a single curve often can be used as both a left and right turn. In an extreme case this will result in the following configurations; A-D, A-BL-D, A-BR-D, A-CL-D, A-CR-D, A-BL-CL-D, A-BL-CR-D, A-BR-CL-D, A-BR-CR-D, A-CL-BL-D, A-CL-BR-D, A-CR-BL-D and A-CR-BR-D. It is unrealistic to enter all these configurations as separate modules. Maybe a *package* with the four module is a better choice in this case.
 
-#### Module Gable
-- **Gable Designation** is the short description of the gable, e.g. *1*, *2* or *East*, *West" or anything else the owner finds relevant.
+#### Module Entry
+A module entry is a gable where trains can enter and exit.
+- **Direction** is either *from west* or *from east*. A module can have several entries from the same direction. You, as a module owner, decides which end of the module that is *west* and *east*. The direction will be used in coming features.
+- **Designation** is the short description of the module entry.
 - **Gable Standard**, e.g. *B96-S*, *B88*, *Special* etc. Administrators can add gable standards as needed.
-
 
 #### Module Ownership
 In order to handle who may create, update and delete modules, the owners of the modules must be specified. A module can be owned by one or several individuals, or an association, or a combination of these. Module ownership is therefore defined like this:
