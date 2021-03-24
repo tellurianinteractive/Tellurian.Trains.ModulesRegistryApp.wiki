@@ -13,6 +13,7 @@ This is an overview over current terminology used in the scheduling tool.
 |**Meeting Organizer**| One or several *users* promoted to organize a *meeting*.
 |**Module**| A unit of track, optionally with landscape, built according some standard. A *module* can consist of one or several physical *module sections*. 
 |**Module Configuration**| A special setup/variant of a module, where some *module sections* can be omitted or added or combined in other ways.
+|**Module Entry**| A track connection that have a path into the module. This is mostly relevant for stations.
 |**Module Ownership**| One or several *persons* or a *group* that owns a *module*.
 |**Module Package**| A physical box that contains one or several *modules*.
 |**Module Section**| A *module* consists of one or several sections. Each section is an atomic unit.
