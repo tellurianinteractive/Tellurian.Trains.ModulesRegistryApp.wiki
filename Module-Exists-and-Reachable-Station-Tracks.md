@@ -21,3 +21,4 @@ By visually orientate the station so the most (or average) track direction becom
 the ends of the station will either be on the *west* or *east* side. 
 At station exit on the west side, *eastbound* trains will enter and *westbound* trains will exit.
 One-way tracks at both *module exits* and *station tracks* could be either *eastbound* or *westbund*. 
+
