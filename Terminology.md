@@ -4,7 +4,7 @@ This is an overview over current terminology used in the Module Registry.
 | :--- | :--------- |
 |**Country**| An administrative unit. *Persons* and *groups* always belong to a country.
 |**Country Administrator**| A *user* than can manage all data for all *persons*, *groups* located in the country and *modules* owned by these *persons* and *groups*.
-|**Domain**| A categorisation of *groups*. An example of a *domain* is 'FREMO'. All groups in the same *domain* share some visibility of data.
+|**Domain**| A categorisation of *groups*. An example of a *domain* is 'FREMO'. All groups in the same *domain* share some visibility of data, also across countries.
 |**Global Administrator**| A *user* than can manage all data for all *persons*, *groups* and *modules* owned by these *persons* and *groups*.
 |**Group**| Any set of people that have a reason to administer *modules* collectively.
 |**Group Administrator**| A *group member* that can add/remove *group members* and/or may create/edit any of the *group members* *modules*.
