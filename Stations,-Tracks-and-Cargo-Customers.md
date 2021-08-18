@@ -30,13 +30,14 @@ A station may have zero or any number of cargo customers. Properties for each cu
 - **Track or Area** is the default track or loading area where the customer ships and receive cargo. The track or area does not need to be defined as a *station track*, and it can be overridden for specific arriving or departing cargo.
 - **Track or Area Color** is an optional way to add colouring to the waybills to easier find where to load or unload.
 
-#### Station Customer Cargo
+#### Station Customer Cargo Flow
 For each station customer any number of inbound or outbound quantities of specific cargo can be defined:
-- **Type of Cargo** from a predefined set of cargo (maybe based on NHM-database?).
+- **Type of Cargo** from a predefined set of cargo, which are NMH-encoded.
 - **Required Wagon Classes** is only specified to override default defined for the type of cargo.
 - **Direction** as *inbound*, *outbound*, *import*, *export*, the two latter suitable for harbours, terminals, etc.
 - **Operating Days** when shipping or expect receiving.
 - **Quantity** expressed as *wagons*, but prepared to be extended to *cubic metres*, *tonnes* or *pieces*. However, this requires detailed data about wagon capacity.
+- **Package Unit** is optional and can be one of a set of system fixed values, i.e. *barrels* or *20" Standard Container*. 
 - **Ready time** defines when either when cargo is ready to be shipped or when it is unloaded. This intended to be resolved when printing loading or unloading instructions on waybills.
 - **Track or Area** only if overriding default for customer.
 - **Track or Area Color** if overriding default for customer.
