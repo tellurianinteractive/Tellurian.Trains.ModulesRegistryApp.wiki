@@ -32,7 +32,7 @@ A station may have zero or any number of cargo customers. Properties for each cu
 
 #### Station Customer Cargo Flow
 For each station customer any number of inbound or outbound quantities of specific cargo can be defined:
-- **Type of Cargo** from a predefined set of cargo, which are NMH-encoded.
+- **Type of Cargo** from a predefined set of cargo, which are [NMH-encoded](https://uic.org/freight/freight-IT/article/nhm).
 - **Required Wagon Classes** is only specified to override default defined for the type of cargo.
 - **Direction** as *inbound*, *outbound*, *import*, *export*, the two latter suitable for harbours, terminals, etc.
 - **Operating Days** when shipping or expect receiving.
