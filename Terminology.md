@@ -17,8 +17,9 @@ This is an overview over current terminology used in the Module Registry.
 |**Meeting Participant**| A *person* that has registered to attend to a *module meeting*.
 |**Module**| A unit of track, optionally with landscape, built according some standard. A *module* can consist of one or several physical *module sections*. 
 |**Module Variant**| A special setup/variant of a module, where some *module sections* can be omitted or added or combined in other ways.
-|**Module Exit**| A track connection that have a path that leads out from the module. A *module exit* is often corresponds one-to-one with a *gable*.
-|**Module Gable**| A module gable is the side of the module where track ends and should continue on the next module. Module gables can be *external* or *internal*. Internal gables is for example between sections within a station, and these gables does not have to follow any standard. External gables, i.e. gables that faces other persons modules must follow a standard. 
+|**Module End Plate**| A module end plate is the side of the module where track ends and should continue on the next module. Module end plates can be *external* or *internal*. Internal end plates are for example between sections within a station, and these end plates does not have to follow any standard. External end plates, i.e. those that faces other persons modules must follow a standardised *end profile*. 
+|**Module End Profile**| A specific standardisation of the properties of an *end plate*, to make it possible to connect modules to each other, mechanically and electrically.
+|**Module Exit**| A track connection that have a path that leads out from the module. A *module exit* is often corresponds one-to-one with a *end plate*.
 |**Module Ownership**| One or several *persons* or a *group* that owns a *module*.
 |**Module Package**| A physical box that contains one or several *modules*.
 |**Module Section**| A *module* consists of one or several sections. Each section is an atomic unit. *Note that individual sections should not be registered in the Module Registry*.
