@@ -11,7 +11,7 @@ Is all tracks planned and operated as unit. It can have both normal- and narrow 
 - **Theme** of layout that may restrict what modules that are welcome.
 
 ### Module Submission
-Are *module packages* submitted to a specific *layout* at a specific *meeting*.
+A *module packages* is submitted to a specific *layout* at a specific *meeting*.
 A *module package* is a grouping of modules that can be treated as one unit of transport.
 
 Module packages can be submitted according one of the principle below:
