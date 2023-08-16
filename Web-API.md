@@ -25,6 +25,8 @@ https://moduleregistry.azurewebsites.net/api/meetings?apikey=69ee281b-6517-4eaf-
 
 ### Cargo types
 Retrieves all cargo types currently available in the Module Registry. Includes translations to all supported languages.
+
+> NOTE: Cargo types with NHM-code zero are generic types.
 ```
 https://moduleregistry.azurewebsites.net/api/cargoes?apikey={your API-key}
 ```
