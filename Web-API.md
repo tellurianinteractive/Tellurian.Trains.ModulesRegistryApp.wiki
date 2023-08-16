@@ -1,3 +1,22 @@
+The Module Registry also have an open web API.
+Currently the following data can be retrieved:
+
+## Meetings
+Instead om maintaining your own meeting information, you can reterive meeting information from the Module Registry:
+```
+https://moduleregistry.azurewebsites.net/api/meetings?apikey={your API-key}&culture={language}&countries={country-codes}
+```
+- **Your API-key** can be found in your *User Settings*. Administrators must grant you API-access.
+- **Language** controls the presentation language of the data retrieved. Language is the two-letter ISO code. Defaults to *en* English.
+- **Countries** is optional for filtering result to one or several countries. Valid values are a comma-separated list of domain suffixes.
+
+Example
+```
+https://moduleregistry.azurewebsites.net/api/meetings?apikey=69ee231b-6517-4eaf-9132-a5d1d3cb6251&culture=sv&countries=se,dk,no
+```
+
+
+
 Data about *modules* and *layouts* will probably be needed elsewhere.
 So an API to get data will be needed.
 
