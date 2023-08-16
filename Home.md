@@ -19,5 +19,5 @@ Read more:
 - Concepts for [Stations, Tracks and Cargo Customers](Stations,-Tracks-and-Cargo-Customers)
 - Concepts for [Meetings, Layouts and Module Submissions](Meetings,-Layouts-and-Module-submissions)
 - Some thoughts of [Distance, Speed and Time](https://github.com/tellurianinteractive/Tellurian.Trains.TimetablePlanningApp/wiki/Distance,-Speed-and-Time)
-- Some first thoughts on [Web API](Web-API)
+- Documentation of the open [Web API](Web-API)
 - [Terminology](Terminology)
