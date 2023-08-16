@@ -5,6 +5,7 @@ The Module Registry also have an open web API.
 - Using personal *API keys*. They can be granted and revoked for individual users.
 
 ## Current API
+> NOTE: API-keys in examples are invalid!
 Currently the following data can be retrieved:
 
 ### Meetings
@@ -18,7 +19,7 @@ https://moduleregistry.azurewebsites.net/api/meetings?apikey={your API-key}&cult
 
 Example of retrieving all meetings in Sweden, Denmark and Norway in Swedish:
 ```
-https://moduleregistry.azurewebsites.net/api/meetings?apikey=69ee231b-6517-4eaf-9132-a5d1d3cb6251&culture=sv&countries=se,dk,no
+https://moduleregistry.azurewebsites.net/api/meetings?apikey=69ee281b-6517-4eaf-9132-a5d5d3cb6251&culture=sv&countries=se,dk,no
 ```
 
 ### Cargo types
