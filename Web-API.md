@@ -1,6 +1,5 @@
-The Module Registry also have an open web API.
-
 ## General
+The Module Registry also have an open web API.
 ### Protection
 - Only accessible over *https*.
 - Using personal *API keys*. They can be granted and revoked for individual users.
