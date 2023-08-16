@@ -17,7 +17,9 @@ https://moduleregistry.azurewebsites.net/api/meetings?apikey={your API-key}&cult
 - **Countries** is optional for filtering result to one or several countries. Valid values are a comma-separated list of domain suffixes.
 
 Example
-> https://moduleregistry.azurewebsites.net/api/meetings?apikey=69ee231b-6517-4eaf-9132-a5d1d3cb6251&culture=sv&countries=se,dk,no
+```
+https://moduleregistry.azurewebsites.net/api/meetings?apikey=69ee231b-6517-4eaf-9132-a5d1d3cb6251&culture=sv&countries=se,dk,no
+```
 
 ### Cargo types
 Retrieves all cargo types currently available in the Module Registry. Includes translations to all supported languages.
